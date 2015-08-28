@@ -77,11 +77,11 @@ stick.getFlex();
 stick.setFlex(flex);
 ```
 
-#### Term Initialize
-The term initialize should be used where an object or a concept is established.
+#### Term init
+The term initshould be used where an object or a concept is established.
 ```c++
-rink.initializePaintedLines();  
-video.initializeOnScreenScore();
+rink.initPaintedLines();  
+video.initOnScreenScore();
 ```
 #### Variables representing GUI components
 Variables representing GUI components should be suffixed by the component type name.
