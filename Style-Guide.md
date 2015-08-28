@@ -4,7 +4,7 @@
 Local/Public variables will be Camel Case. Ex: `myVar`
 
 #### Private Variables
-Private variables will be Camel Case with an "m_" in front. Ex: `m_myVar`
+Private and protected variables will be Camel Case with an "m_" in front. Ex: `m_myVar`
 
 #### Functions
 Functions (all of them) are also Camel Case. Ex: `myFunc()`
