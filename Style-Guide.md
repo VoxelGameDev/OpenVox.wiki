@@ -197,3 +197,7 @@ The name is not an assignment, it merely shows who created the TODO so other pro
 #### Files
 
 Source code is PascalCase, data files are snake_case
+
+#### Directories
+
+Directories are snake_case
