@@ -168,15 +168,7 @@ Header files should be surrounded by the following code on creation:
     
     #pragma once
     
-    #ifndef VGD_$FILE_BASE$_$FILE_EXT$__
-    //! @cond DOXY_SHOW_HEADER_GUARDS
-    #define VGD_$FILE_BASE$_$FILE_EXT$__
-    //! @endcond
-    
-    
     // FILE CODE
-    
-    #endif // !VGD_$FILE_BASE$_$FILE_EXT$__
 
 #### .hpp files
 
