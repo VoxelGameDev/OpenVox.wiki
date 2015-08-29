@@ -170,6 +170,10 @@ Header files should be surrounded by the following code on creation:
     
     // FILE CODE
 
+#### .h files
+
+Files that are declaration only, or with very little implementation. Usually accompanied by a cpp file if they need implementation.
+
 #### .hpp files
 
 Files that have implementation such as files for template code should be .hpp instead of .h
@@ -189,3 +193,7 @@ TODO's should follow google style guide.
 //TODO(YOURNAME): ...
 
 The name is not an assignment, it merely shows who created the TODO so other programmers can know without needing to check blame.
+
+#### Files
+
+Source code is PascalCase, data files are snake_case
