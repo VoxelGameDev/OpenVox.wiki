@@ -181,3 +181,11 @@ Files that have implementation such as files for template code should be .hpp in
 #### namespaces
 
 namespaces are lower case.
+
+#### TODO
+
+TODO's should follow google style guide.
+
+//TODO(YOURNAME): ...
+
+The name is not an assignment, it merely shows who created the TODO so other programmers can know without needing to check blame.
