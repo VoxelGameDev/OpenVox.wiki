@@ -140,7 +140,7 @@ and A-Z within blocks (except for the first two includes):
 #include "MyProjectFiles.h"
 ```
 
-#### enum constants can be prefixed by a common type name.
+#### If you have to use them, enum constants should be prefixed by a common type name.
 ```c++
 enum Jersey {
   JERSEY_HOME,
@@ -150,3 +150,42 @@ enum Jersey {
 ```
 
 #### macros should be all caps separated by _
+
+#### Engine Header Files
+
+Header files should be surrounded by the following code on creation:
+
+    //
+    // $FILE_BASE$.$FILE_EXT$
+    // VGD Engine
+    //
+    // Created by YOURNAME on $DAY$ $MONTHNAME$ $YEAR$
+    //
+    
+    /*! \file $FILE_BASE$.$FILE_EXT$
+    * @brief $end$ SHORTDESCRIPTION
+    */
+    
+    #pragma once
+    
+    #ifndef VGD_$FILE_BASE$_$FILE_EXT$__
+    //! @cond DOXY_SHOW_HEADER_GUARDS
+    #define VGD_$FILE_BASE$_$FILE_EXT$__
+    //! @endcond
+    
+    
+    // FILE CODE
+    
+    #endif // !VGD_$FILE_BASE$_$FILE_EXT$__
+
+#### .hpp files
+
+Files that have implementation such as files for template code should be .hpp instead of .h
+
+#### .inl files
+
+.inl files can be used to separate implementation from the header for template .hpp files. They should be included at the bottom of the .hpp file and can never be included anywhere else. They don't need include guards.
+
+#### namespaces
+
+namespaces are lower case.
